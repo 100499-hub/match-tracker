@@ -61,15 +61,24 @@ public class MatchTracker {
     }
 
     public static int readNumber(Scanner input, String question){
-        System.out.print(question);
-        while(!input.hasNextInt()){
-            System.out.println("Type a whole number");
-            input.nextLine();
-        }
-        int number = input.nextInt();
-        input.nextLine();
+        while(true){
 
-        return number;
+            System.out.print(question);
+            while(!input.hasNextInt()){   
+                System.out.println("Type a whole number");
+                input.nextLine();
+
+                System.out.print(question);
+                
+            }
+            int number = input.nextInt();
+            input.nextLine();
+            if(number >= 0){
+                return number;
+            }
+            System.out.println("Negative numbers are not allowed");
+        }
+
     }
 
     public static boolean readYesNo(Scanner input, String question, String yes, String no){
