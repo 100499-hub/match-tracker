@@ -1,10 +1,13 @@
 # Match Tracker
 
-This program creates a Match history from the user input, it can then display a history match and display the user's stats like kda, average kda, total wins and best kda/mathh
+A Java console program that records game matches and shows your match history and stats, such as win rate, average KDA and best match.
 
 ## Features
-- ...
-
+- Add normal and ranked games.
+- Display history of matches
+- Display stats of user based on matches from history
+- Handles invalid input and asks again until it's valid
+  
 ## How to run
 ```bash
 javac MatchTracker/*.java
@@ -12,6 +15,7 @@ java MatchTracker.MatchTracker
 ```
 
 ## Example
+```
 1. Add match
 2. Show history
 3. Show stats
@@ -24,30 +28,7 @@ Assists: 6
 Win or Lost(w/l): w
 Ranked? y/n: y
 Points: 20
-1. Add match
-2. Show history
-3. Show stats
-4. Quit
-Choice: 1
-Character: Archer
-Kills: 2
-Deaths: 7
-Assists: 5
-Win or Lost(w/l): l
-Ranked? y/n: y
-Points: 15
-1. Add match
-2. Show history
-3. Show stats
-4. Quit
-Choice: 1
-Character: Mage
-Kills: 5
-Deaths: 0
-Assists: 3
-Win or Lost(w/l): w
-Ranked? y/n: y
-Points: 20
+... (two more matches added)
 1. Add match
 2. Show history
 3. Show stats
@@ -73,6 +54,9 @@ Best match: [Ranked] Win - Mage 5/0/3 (KDA 8.00) +20 points
 4. Quit
 Choice: 4
 Goodbye!
+```
 
 ## What I learned
-- ...
+- I wrote `readNumber` and `readYesNo` because I noticed I was repeating code, so I moved it into methods that handle user input.
+- A bug I fixed was an `if` that was always false. I was comparing text with `==`, which checks whether two objects are the same one, instead of `equalsIgnoreCase`, which compares the text.
+- I used inheritance for `RankedMatch` so `addMatch` in `Player` works with both normal and ranked matches.
