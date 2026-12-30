@@ -1,6 +1,6 @@
 # Match Tracker
 
-One or two sentences: This program creates a Match history from the user input, it can then display a history match and display the user's stats like kda, average kda, total wins and best kda/mathh
+This program creates a Match history from the user input, it can then display a history match and display the user's stats like kda, average kda, total wins and best kda/mathh
 
 ## Features
 - ...
